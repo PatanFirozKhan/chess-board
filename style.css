@@ -1,0 +1,88 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+.chess-container{
+    text-align: center;
+}
+
+/* Top & Bottom Letters */
+.coordinates-top,
+.coordinates-bottom{
+    display: grid;
+    grid-template-columns: repeat(8, 80px);
+    margin: 10px 0;
+    font-size: 28px;
+    color: #8b4b44;
+}
+
+.board-wrapper{
+    position: relative;
+    display: inline-block;
+}
+
+/* Left Numbers */
+.coordinates-left{
+    position: absolute;
+    left: -35px;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 28px;
+    color: #8b4b44;
+}
+
+
+.coordinates-right{
+    position: absolute;
+    right: -35px;
+    top: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 28px;
+    color: #8b4b44;
+}
+
+
+.board{
+    display: grid;
+    grid-template-columns: repeat(8, 80px);
+    grid-template-rows: repeat(8, 80px);
+    border: 4px solid #d8cfcf;
+}
+
+.box{
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 42px;
+}
+
+.white{
+    background-color: #f5eded;
+}
+
+.brown{
+    background-color: #b56557;
+}
+
+
+.black-piece{
+    color: black;
+}
+
+.white-piece{
+    color: white;
+    text-shadow: 1px 1px 2px #999;
+}
